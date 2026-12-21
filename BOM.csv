@@ -1,4 +1,5 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 Seeed XIAO ESP32-S3,1,Seeed Studio,$7.49,$7.49,https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html
 "Main PCB (round, 2-layer)",5,JLCPCB,$0.40,$2.00,https://jlcpcb.com
+"Petal PCB (10 x 16 mm, 2-layer)",10,JLCPCB,$0.20,$2.00,https://jlcpcb.com
 Estimated total shipping,1,,,$0.00,
